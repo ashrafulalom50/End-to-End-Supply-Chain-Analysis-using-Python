@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter checkpoints and local settings
+.ipynb_checkpoints/
+.jupyter/
+
+# Local data files (dataset is not distributed with this repository)
+data/*
+!data/README.md
+!data/.gitkeep
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
